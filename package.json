@@ -1,0 +1,16 @@
+{
+  "name": "bot-guloso-rankeador",
+  "version": "1.0.0",
+  "description": "Bot de ranking e votação divertida para WhatsApp Cloud API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
